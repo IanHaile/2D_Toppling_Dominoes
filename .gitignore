@@ -6,3 +6,4 @@
 conjecture_checker.py
 data.json
 rust_visual.py
+__pycache__/
